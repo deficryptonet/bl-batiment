@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BL Bâtiment — A · Signature</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="assets/photos.js"></script>
+<script src="assets/icones.js"></script>
+<style>
+:root{--ink:#f4f1ec;--mute:rgba(244,241,236,.62);--bg:#0b0d10;--blue:#2a7bf0;--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Jost,sans-serif;font-weight:300}
+a{color:inherit;text-decoration:none}
+.serif{font-family:"Cormorant Garamond",serif;font-weight:500}
+/* HERO */
+.hero{position:relative;height:100vh;min-height:680px;overflow:hidden}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.03);transition:opacity 1.2s ease,transform 7s ease;background-position:center 40%}
+.bg.on{opacity:1;transform:scale(1)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,13,16,.85) 0%,rgba(11,13,16,0) 22%),linear-gradient(90deg,#0b0d10 0%,rgba(11,13,16,.82) 30%,rgba(11,13,16,.35) 62%,rgba(11,13,16,.55) 100%),linear-gradient(0deg,#0b0d10 0%,rgba(11,13,16,.85) 18%,transparent 48%),radial-gradient(ellipse 80% 70% at 70% 45%,transparent 40%,rgba(11,13,16,.7) 100%)}
+header{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px 5vw}
+.logo{display:flex;align-items:center;gap:14px}.logo img{height:62px;display:block;filter:drop-shadow(0 4px 14px rgba(0,0,0,.5))}.wm{display:flex;flex-direction:column;line-height:1}.wm1{font-family:Montserrat,sans-serif;font-weight:800;font-size:26px;letter-spacing:.01em;color:#3d8bff}.wm1 b{color:#fff;font-weight:800}.wm2{font-family:Montserrat,sans-serif;font-weight:600;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-top:7px}
+nav{display:flex;gap:38px;font-size:14.5px;font-weight:500;letter-spacing:.13em;text-transform:uppercase}
+nav a{opacity:.8}nav a:hover{opacity:1}
+.call{display:flex;align-items:center;gap:10px;background:var(--blue);color:#fff;padding:12px 20px;font-size:16px;font-weight:600;letter-spacing:.04em;box-shadow:0 10px 30px -8px rgba(42,123,240,.7)}.call small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.8;font-weight:500}
+.hc{position:absolute;z-index:3;left:5vw;bottom:clamp(120px,19vh,200px);max-width:680px}
+.kick{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:#9cc2ff}
+.hc h1{font-size:clamp(40px,5.2vw,78px);line-height:1.02;margin:18px 0 20px}
+.hc h1 em{font-style:italic;color:#9cc2ff}
+.hc p{font-size:17px;color:var(--mute);max-width:520px;line-height:1.7}
+.hc .t{transition:opacity .5s}
+.btns{display:flex;gap:16px;margin-top:30px;flex-wrap:wrap}
+.b{padding:16px 32px;background:var(--blue);font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+.b.g{background:transparent;border:1px solid var(--line)}
+.tabs{position:absolute;z-index:4;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.tab{padding:22px 5vw 24px;cursor:pointer;position:relative;border-right:1px solid var(--line);transition:background .3s}
+.tab:last-child{border:0}.tab:hover{background:rgba(255,255,255,.04)}
+.tab small{font-size:12px;letter-spacing:.2em;color:var(--mute)}
+.tab h3 svg{color:#9cc2ff;vertical-align:-3px;margin-right:6px}.tab h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:26px;margin-top:4px}
+.tab:before{content:"";position:absolute;top:-1px;left:0;height:2px;width:0;background:var(--blue)}
+.tab.on:before{animation:bar 6s linear forwards}
+@keyframes bar{to{width:100%}}
+/* SECTIONS */
+section{padding:130px 5vw}
+.lab{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#9cc2ff}
+h2.serif{font-size:clamp(38px,4.8vw,66px);line-height:1.05;margin-top:16px}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:end}
+.intro p{color:var(--mute);font-size:18px;line-height:1.8}
+/* GALERIE ONGLETS */
+.gt{display:flex;gap:10px;margin:60px 0 30px;flex-wrap:wrap}
+.gt button{background:none;border:1px solid var(--line);color:var(--ink);padding:12px 26px;font:inherit;font-size:13px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.gt button.on{background:var(--ink);color:var(--bg)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:260px;gap:12px}
+.gal div{background-size:cover;background-position:center;animation:fade .7s both;box-shadow:inset 0 0 60px 10px rgba(11,13,16,.55)}
+.gal div:nth-child(1){grid-column:span 2;grid-row:span 2}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}}
+.num{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.num div{padding:50px 30px;border-right:1px solid var(--line)}.num div:last-child{border:0}
+.num b{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:64px;display:block;line-height:1}
+.num span{color:var(--mute);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.quote{display:grid;grid-template-columns:1fr 1.2fr;min-height:560px}
+.quote .ph{background-size:cover;background-position:center;-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent);mask-image:linear-gradient(90deg,#000 55%,transparent)}.quote{background:#12161b}
+.quote .tx{background:#12161b;padding:8vw 6vw;display:flex;flex-direction:column;justify-content:center}
+.quote blockquote{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,2.8vw,40px);line-height:1.3;font-style:italic;margin:24px 0}
+.quote cite{font-style:normal;color:var(--mute);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.cta{text-align:center;position:relative;padding:160px 5vw;background-size:cover;background-position:center}
+.cta:before{content:"";position:absolute;inset:0;background:rgba(8,10,13,.78)}
+.cta>*{position:relative}
+.callA{margin:0 5vw 90px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding:44px 50px;border:1px solid var(--line);background:linear-gradient(120deg,rgba(42,123,240,.18),rgba(42,123,240,0) 60%)}.callA h3{font-size:clamp(28px,3vw,42px);margin-top:8px}.callbtn{display:flex;align-items:center;gap:16px;background:var(--blue);padding:20px 34px;font-size:clamp(22px,2.4vw,32px);font-weight:600;letter-spacing:.03em}.callbtn small{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.8;font-weight:500}
+footer{padding:50px 5vw;display:flex;justify-content:space-between;color:var(--mute);font-size:13px;flex-wrap:wrap;gap:20px;border-top:1px solid var(--line)}
+@media(max-width:860px){nav{display:none}.call small{display:none}.call{font-size:15px;padding:12px 16px}.logo img{height:44px!important}.wm1{font-size:19px}.wm2{display:none}.callA{padding:30px 24px}.intro,.quote{grid-template-columns:1fr}.quote .ph{min-height:300px}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.num{grid-template-columns:1fr 1fr}.tab{padding:18px 16px}.tab h3 svg{color:#9cc2ff;vertical-align:-3px;margin-right:6px}.tab h3{font-size:20px}.tab small{display:none}.hc{bottom:18vh}section{padding:90px 6vw}.logo img{height:40px}}
+</style>
+</head>
+<body>
+<section class="hero" style="padding:0">
+ <div class="bg" id="bg0"></div><div class="bg" id="bg1"></div><div class="bg" id="bg2"></div>
+ <header><a class="logo"><img src="assets/logo-dessin.png" alt="BL Bâtiment"><span class="wm"><span class="wm1"><b>BL</b> BATIMENT</span><span class="wm2">Couverture · Maçonnerie · Peinture</span></span></a><nav><a>Savoir-faire</a><a>Réalisations</a><a>Entreprise</a><a>Contact</a></nav><a class="call" href="tel:+336XXXXXXXX"><i data-ico="telephone" data-size="22"></i><span><small>Appel gratuit</small>06 XX XX XX XX</span></a></header>
+ <div class="hc"><span class="kick">BL Bâtiment — Artisans depuis 20XX</span>
+  <div class="t" id="txt"><h1 class="serif" id="h1"></h1><p id="p"></p></div>
+  <div class="btns"><a class="b">Demander un devis</a><a class="b g" href="tel:+336XXXXXXXX" style="display:flex;align-items:center;gap:10px"><i data-ico="telephone" data-size="18"></i>Appeler le 06 XX XX XX XX</a></div></div>
+ <div class="tabs" id="tabs">
+  <div class="tab"><small>01</small><h3><i data-ico="toit" data-size="26"></i> Couverture</h3></div>
+  <div class="tab"><small>02</small><h3><i data-ico="truelle" data-size="26"></i> Maçonnerie</h3></div>
+  <div class="tab"><small>03</small><h3><i data-ico="rouleau" data-size="26"></i> Peinture</h3></div>
+ </div>
+</section>
+
+<section><div class="intro"><div><span class="lab">La maison</span><h2 class="serif">Trois métiers d'art,<br>une seule signature.</h2></div><p>Du faîtage aux finitions, BL Bâtiment réunit couvreurs, maçons et peintres. Un interlocuteur unique, une exigence constante : celle d'un travail qui traverse le temps.</p></div>
+ <div class="gt" id="gt"><button data-k="couverture" class="on">Couverture</button><button data-k="maconnerie">Maçonnerie</button><button data-k="peinture">Peinture</button></div>
+ <div class="gal" id="gal"></div>
+</section>
+
+<div class="callA"><div><span class="lab">Un projet similaire ?</span><h3 class="serif">Parlons-en de vive voix.</h3></div><a href="tel:+336XXXXXXXX" class="callbtn"><i data-ico="telephone" data-size="26"></i><span><small>Appelez-nous</small>06 XX XX XX XX</span></a></div>
+<div class="num"><div><b>15+</b><span>Années</span></div><div><b>500</b><span>Chantiers</span></div><div><b>10 ans</b><span>Décennale</span></div><div><b>4,9</b><span>Note Google</span></div></div>
+
+<div class="quote"><div class="ph" id="qph"></div><div class="tx"><span class="lab">Témoignage</span><blockquote>« Toiture, façade et peintures confiées à la même équipe. Rigueur, propreté, conseils justes : un travail d'orfèvre. »</blockquote><cite>Famille Le G. — Rénovation complète</cite></div></div>
+
+<section class="cta" id="cta"><span class="lab">Votre projet</span><h2 class="serif" style="margin:18px 0 36px">Donnons forme à votre maison.</h2><div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap"><a class="callbtn" href="tel:+336XXXXXXXX"><i data-ico="telephone" data-size="24"></i>06 XX XX XX XX</a><a class="b g" style="display:flex;align-items:center">Demander un devis</a></div></section>
+<footer><a class="logo"><img src="assets/logo-dessin.png" alt=""><span class="wm"><span class="wm1"><b>BL</b> BATIMENT</span><span class="wm2">Couverture · Maçonnerie · Peinture</span></span></a><span>© BL Bâtiment — Couverture · Maçonnerie · Peinture</span><span>Mentions légales · Plan du site</span></footer>
+
+<script>
+const P=BL_PHOTOS, D=[
+ {k:"couverture",h:"Des toitures<br>faites pour <em>durer</em>.",p:"Ardoise, tuile, zinc : rénovation, entretien et zinguerie réalisés dans les règles de l'art."},
+ {k:"maconnerie",h:"Bâtir solide,<br>bâtir <em>beau</em>.",p:"Extensions, murs, façades et terrasses : des ouvrages pensés pour les générations futures."},
+ {k:"peinture",h:"La finition<br>qui <em>révèle</em> tout.",p:"Intérieurs, façades, boiseries : des teintes justes et une application impeccable."}];
+D.forEach((d,i)=>document.getElementById('bg'+i).style.backgroundImage=`url(${blImg(P[d.k][i===0?0:i===1?1:0],2200)})`);
+const tabs=[...document.querySelectorAll('.tab')];let cur=-1,timer;
+function show(i){if(i===cur)return;cur=i;D.forEach((_,j)=>document.getElementById('bg'+j).classList.toggle('on',j===i));
+ const t=document.getElementById('txt');if(!h1.innerHTML){h1.innerHTML=D[i].h;p.textContent=D[i].p}else{t.style.opacity=0;setTimeout(()=>{h1.innerHTML=D[i].h;p.textContent=D[i].p;t.style.opacity=1},350)}
+ tabs.forEach((x,j)=>{x.classList.remove('on');void x.offsetWidth;x.classList.toggle('on',j===i)});
+ clearTimeout(timer);timer=setTimeout(()=>show((i+1)%3),6000);}
+tabs.forEach((t,i)=>t.onclick=()=>{cur=-1;show(i)});show(0);
+function gal(k){document.getElementById('gal').innerHTML=P[k].slice(0,6).map((id,i)=>`<div style="background-image:url(${blImg(id,1000)});animation-delay:${i*.07}s"></div>`).join('')}
+document.querySelectorAll('#gt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#gt button').forEach(x=>x.classList.remove('on'));b.classList.add('on');gal(b.dataset.k)});gal('couverture');
+qph.style.backgroundImage=`url(${blImg(P.maisons[2],1400)})`;cta.style.backgroundImage=`url(${blImg(P.maisons[3],2000)})`;
+</script>
+<style>.mbar{display:none}@media(max-width:860px){body{padding-bottom:58px}.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;font-weight:600;font-size:15px}.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:19px 0;text-decoration:none;color:#fff}.mbar a:first-child{background:#2a7bf0}.mbar a:last-child{background:#12161b}}</style>
+<div class="mbar"><a href="tel:+336XXXXXXXX"><i data-ico="telephone" data-size="18"></i>Appeler</a><a><i data-ico="devis" data-size="18"></i>Mon devis</a></div>
+</body></html>

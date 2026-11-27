@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BL Bâtiment — C · Industriel</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="assets/photos.js"></script>
+<script src="assets/icones.js"></script>
+<style>
+:root{--k:#15191e;--k2:#1d2228;--k3:#262c33;--b:#e9ebee;--c:#f3f4f6;--mute:#8a939e;--line:#2f363e;--lline:#d9dde2;--blue:#1d6ef0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:var(--k);background:var(--c);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.bc{font-family:Archivo,sans-serif;text-transform:uppercase}
+.wrap{max-width:1360px;margin:0 auto;padding:0 36px}
+/* en-tête */
+header{background:var(--k);color:#fff;position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:stretch;justify-content:space-between;height:100px}
+.lk{display:flex;align-items:center;gap:14px}
+.lk img{height:66px}
+.lk{white-space:nowrap}.lk b{font-family:Montserrat,sans-serif;font-weight:800;font-size:28px;color:#3d8bff;letter-spacing:.01em;line-height:1}.lk b i{font-style:normal;color:#fff}
+.lk small{display:block;font-family:Archivo;text-transform:uppercase;letter-spacing:.16em;font-size:13px;color:var(--mute);margin-top:6px;font-weight:600}
+nav{display:flex}
+nav a{display:flex;align-items:center;padding:0 16px;white-space:nowrap;font-family:Archivo;font-weight:600;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#c9cfd6;border-left:1px solid var(--line)}
+nav a:hover{color:#fff;background:var(--k2)}
+.tel{display:flex;align-items:center;gap:12px;padding:0 0 0 20px;flex-shrink:0;border-left:1px solid var(--line)}
+.tel .ic{width:52px;height:52px;background:var(--blue);display:grid;place-items:center}
+.tel small{display:block;font-family:Archivo;text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--mute);font-weight:600}
+.tel{white-space:nowrap}.tel b{font-family:Archivo;font-size:23px;font-weight:800;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:Archivo;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:15px;padding:18px 28px;background:var(--blue);color:#fff}
+.btn.l{background:transparent;border:1px solid #4a525c;color:#fff}
+.btn.d{background:var(--k);color:#fff}
+/* hero */
+.hero{background:var(--k);color:#fff;display:grid;grid-template-columns:1fr 1.25fr;min-height:min(calc(100vh - 100px),820px)}
+.hero .tx{padding:80px 60px 80px max(36px,calc((100vw - 1360px)/2 + 36px));display:flex;flex-direction:column;justify-content:center;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;background-position:-1px -1px}
+.ref{text-transform:uppercase;font-family:Archivo;font-weight:600;letter-spacing:.16em;font-size:12px;color:#6ea4ff;display:flex;align-items:center;gap:14px}
+.ref:before{content:"";width:40px;height:2px;background:var(--blue)}
+.hero h1{font-family:Archivo;font-weight:700;text-transform:uppercase;font-size:clamp(40px,4.4vw,68px);line-height:1;letter-spacing:-.01em;margin:24px 0}
+.hero h1 span{color:#6ea4ff}
+.hero p{color:#aeb6c0;font-size:18px;max-width:500px;margin-bottom:36px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}.hero .ctas .btn{white-space:nowrap}
+.vis{position:relative;overflow:hidden;min-height:560px}
+.vis .im{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .8s}
+.vis .im.on{opacity:1}
+.vis:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--k) 0%,rgba(21,25,30,0) 22%),linear-gradient(0deg,rgba(21,25,30,.85),transparent 45%);pointer-events:none}
+.vtabs{position:absolute;z-index:3;left:40px;right:40px;bottom:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.vtabs button{background:rgba(21,25,30,.72);backdrop-filter:blur(6px);border:0;border-top:3px solid transparent;color:#fff;text-align:left;padding:20px 22px;cursor:pointer;transition:.25s}
+.vtabs button.on{background:rgba(21,25,30,.95);border-color:var(--blue)}
+.vtabs button svg{color:#6ea4ff}
+.vtabs b{display:block;font-family:Archivo;font-weight:700;text-transform:uppercase;font-size:18px;letter-spacing:.02em;margin-top:8px}
+.vtabs small{color:var(--mute);font-size:14px}
+/* bande chiffres */
+.band{background:var(--blue);color:#fff}
+.band .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.band div{padding:34px 26px;border-right:1px solid rgba(255,255,255,.2);display:flex;align-items:baseline;gap:12px}
+.band div:last-child{border:0}
+.band b{font-family:Archivo;font-weight:800;font-size:40px;line-height:1}
+.band span{font-family:Archivo;text-transform:uppercase;letter-spacing:.06em;font-size:13px;font-weight:600;opacity:.9}
+section{padding:110px 0}
+.th{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:56px}
+.th h2{font-family:Archivo;font-weight:700;text-transform:uppercase;font-size:clamp(32px,3.4vw,50px);line-height:1.05;letter-spacing:-.01em}
+.th p{color:#5d6670;font-size:17px;max-width:520px}
+.ref.dk{color:var(--blue)}
+/* prestations par métier */
+.pt{display:flex;border:1px solid var(--lline);width:fit-content;margin-bottom:36px}
+.pt button{background:#fff;border:0;border-right:1px solid var(--lline);padding:16px 28px;font-family:Archivo;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:15px;cursor:pointer;display:flex;align-items:center;gap:10px;color:#5d6670}
+.pt button:last-child{border:0}
+.pt button.on{background:var(--k);color:#fff}.pt button.on svg{color:#6ea4ff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--lline);border:1px solid var(--lline)}
+.it{background:#fff;position:relative;overflow:hidden;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;animation:up .5s both}
+.it .im{position:absolute;inset:0;background-size:cover;background-position:center;transform:scale(1.02);transition:transform .8s}
+.it:hover .im{transform:scale(1.08)}
+.it:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(21,25,30,.92) 0%,rgba(21,25,30,.2) 55%,transparent)}
+.it .c{position:relative;z-index:2;padding:26px;color:#fff}
+.it .n{font-family:Archivo;font-weight:600;letter-spacing:.2em;font-size:13px;color:#6ea4ff}
+.it h3{font-family:Archivo;font-weight:700;text-transform:uppercase;font-size:20px;line-height:1.05;margin:6px 0 8px}
+.it p{font-size:14px;color:#c0c7cf}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+/* appel */
+.call{background:var(--k);color:#fff;display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;padding:46px 54px;margin-top:2px;border-left:6px solid var(--blue)}
+.call h3{font-family:Archivo;font-weight:700;text-transform:uppercase;font-size:clamp(22px,2.2vw,30px);line-height:1.15}
+.call p{color:#aeb6c0;margin-top:8px}
+.call a{display:flex;align-items:center;gap:16px;background:var(--blue);padding:20px 34px;font-family:Archivo;font-weight:800;font-size:clamp(24px,2.4vw,32px);letter-spacing:0}
+/* méthode */
+.dark{background:var(--k);color:#fff}
+.dark .th p{color:#aeb6c0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.steps div{padding:36px 30px 10px 0;border-right:1px solid var(--line);margin-right:30px}
+.steps div:last-child{border:0}
+.steps .n{font-family:Archivo;font-weight:800;font-size:54px;color:var(--k3);line-height:1;-webkit-text-stroke:1px #4a525c}
+.steps svg{color:#6ea4ff;margin:18px 0 12px}
+.steps h4{font-family:Archivo;font-weight:700;text-transform:uppercase;font-size:18px;letter-spacing:.02em}
+.steps p{color:#aeb6c0;font-size:15px}
+/* réalisations */
+.real{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:300px 300px;gap:2px}
+.real a{position:relative;background-size:cover;background-position:center;display:flex;align-items:flex-end}
+.real a:first-child{grid-row:span 2}
+.real a:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(21,25,30,.85),transparent 50%)}
+.real span{position:relative;z-index:2;padding:22px;color:#fff}
+.real small{display:block;font-family:Archivo;font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:#6ea4ff}
+.real b{font-family:Archivo;font-weight:700;text-transform:uppercase;font-size:18px}
+/* avis */
+.avis{display:grid;grid-template-columns:1fr 2fr;gap:2px;background:var(--lline);border:1px solid var(--lline)}
+.avis>div{background:#fff;padding:44px}
+.note b{font-family:Archivo;font-weight:800;font-size:80px;line-height:1}
+.st{display:flex;gap:4px;color:#e0a100;margin:10px 0}
+.note span{color:#5d6670}
+.avis blockquote{font-size:22px;line-height:1.55;font-weight:500}
+.avis cite{display:block;margin-top:20px;font-style:normal;font-family:Archivo;text-transform:uppercase;letter-spacing:.14em;color:#5d6670;font-weight:600}
+footer{background:var(--k);color:var(--mute);padding:64px 0 30px}
+.ft{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:44px}
+.ft h5{font-family:Archivo;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#fff;font-size:14px;margin-bottom:16px}
+.ft a{display:block;padding:4px 0}
+.copy{border-top:1px solid var(--line);margin-top:44px;padding-top:24px;display:flex;justify-content:space-between;font-size:14px;flex-wrap:wrap;gap:12px}
+.mbar{display:none}
+@media(max-width:1560px){.lk small{display:none}}@media(max-width:1300px){.xl{display:none!important}}
+@media(max-width:1100px){nav{display:none}.hero{grid-template-columns:1fr;max-height:none}.vis{min-height:520px}.vis:after{background:linear-gradient(0deg,rgba(21,25,30,.85),transparent 45%)}.grid{grid-template-columns:1fr 1fr}.th,.avis{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.ft{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.wrap{padding:0 20px}.hero .tx{padding:60px 20px}.lk small,.tel small{display:none}.lk b{font-size:20px}.lk img{height:46px}.tel b{font-size:0}.tel{padding-left:14px}.vtabs{left:12px;right:12px;bottom:12px}.vtabs small{display:none}.vtabs b{font-size:17px}.band .wrap,.grid,.real,.ft{grid-template-columns:1fr}.real{grid-template-rows:none}.real a{min-height:240px}.real a:first-child{grid-row:auto}.call{grid-template-columns:1fr;padding:30px 24px}section{padding:80px 0}.pt{width:100%}.pt button{flex:1;padding:14px 8px;font-size:15px;justify-content:center}
+ body{padding-bottom:58px}.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;font-family:Archivo;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:17px}.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:18px 0;color:#fff}.mbar a:first-child{background:var(--blue)}.mbar a:last-child{background:var(--k)}}
+
+/* ===== Système typographique repris de rp-armor-couverture.fr ===== */
+header nav{margin-left:auto}
+header nav a{justify-content:center;padding:0 18px!important;border-left:1px solid var(--line)}
+header nav a:last-of-type{border-right:1px solid var(--line)}
+.tel{border-left:0!important;padding:0 0 0 24px!important}
+body{font-size:1rem;line-height:1.65}
+.wrap{max-width:78rem;padding:0 2.5rem}
+h1,h2,h3,h4,.hero h1,.th h2,.it h3,.call h3,.steps h4,.vtabs b,.real b{text-transform:none!important;font-family:Archivo,sans-serif;font-weight:700;letter-spacing:-.022em;text-wrap:balance}
+.hero h1{font-size:4rem;line-height:.98;margin:22px 0 22px}
+.hero p{font-size:1.0625rem;max-width:30rem}
+.th h2{font-size:2.4rem;line-height:1.02}
+.th p{font-size:1rem}
+.it h3,.real b{font-size:1.12rem;line-height:1.12;letter-spacing:-.014em}
+.steps h4{font-size:1.08rem;letter-spacing:-.014em}
+.steps p,.it p{font-size:.88rem}
+.call h3{font-size:1.9rem;line-height:1.05}
+.vtabs b{font-size:1.05rem;letter-spacing:-.014em;margin-top:8px}
+.vtabs small{font-size:.8rem;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vtabs button{padding:18px 18px;vertical-align:top}
+nav a{text-transform:none!important;letter-spacing:0!important;font-size:.9rem!important;font-weight:700!important;padding:0 14px!important}
+.btn,.pt button{text-transform:none!important;letter-spacing:.01em!important;font-size:.9375rem!important;font-weight:700!important;padding:15px 24px;border-radius:2px;line-height:1}
+.pt button{padding:14px 22px!important}
+.ref{font-size:.6875rem!important;font-weight:700;letter-spacing:.16em!important}
+.ref:before{width:1.75rem}
+.lk b{font-size:24px}.lk img{height:58px}
+.lk small{font-family:Inter,sans-serif!important;text-transform:none!important;letter-spacing:0!important;font-size:.78rem!important;font-weight:500!important}
+.tel small{font-family:Inter,sans-serif!important;text-transform:none!important;letter-spacing:0!important;font-size:.75rem!important;font-weight:500!important}
+.tel b{font-size:1.25rem!important;font-weight:700!important;letter-spacing:-.01em!important}
+.tel .ic{width:46px;height:46px}
+header .wrap{height:88px}
+.hero{min-height:min(calc(100vh - 88px),760px)}
+.band b{font-size:2.4rem;font-weight:700;letter-spacing:-.022em}
+.band span{text-transform:none!important;letter-spacing:0!important;font-family:Inter,sans-serif!important;font-size:.9rem!important;font-weight:500!important}
+.call a{font-size:1.6rem!important;font-weight:700!important;letter-spacing:-.01em!important}
+.call p{font-size:.95rem}
+.note b{font-size:4rem;font-weight:700}
+.avis blockquote{font-size:1.25rem}
+.avis cite,.ft h5,.real small,.it .n{font-size:.6875rem!important;letter-spacing:.14em!important}
+.ft h5{font-size:.75rem!important}
+.steps .n{font-size:2.4rem}
+.hero{grid-template-columns:1fr 1.05fr!important}
+.hero .tx{padding:64px 40px 64px max(2.5rem,calc((100vw - 78rem)/2 + 2.5rem))}
+@media(max-width:680px){.hero .tx{padding:56px 1.25rem}}
+@media(max-width:1100px){.hero h1{font-size:3.2rem}}
+@media(max-width:680px){.hero h1{font-size:2.4rem}.th h2{font-size:1.9rem}.wrap{padding:0 1.25rem}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header><div class="wrap">
+ <a class="lk"><img src="assets/logo-dessin.png" alt="BL Bâtiment"><span><b><i>BL</i> BATIMENT</b><small>Couverture · Maçonnerie · Peinture</small></span></a>
+ <nav><a>Couverture</a><a>Maçonnerie</a><a>Peinture</a><a>Réalisations</a><a class="xl">Contact</a></nav>
+ <a class="tel" href="tel:+336XXXXXXXX"><span class="ic"><i data-ico="telephone" data-size="24"></i></span><span><small>Appel direct</small><b>06 XX XX XX XX</b></span></a>
+</div></header>
+
+<section class="hero" style="padding:0">
+ <div class="tx">
+  <span class="ref">BL Bâtiment — Entreprise générale</span>
+  <h1>Construire.<br>Couvrir.<br><span>Finir.</span></h1>
+  <p>Trois corps de métier maîtrisés par une même équipe. Vos travaux de couverture, de maçonnerie et de peinture, réalisés dans les règles de l'art et livrés dans les délais.</p>
+  <div class="ctas"><a class="btn" href="tel:+336XXXXXXXX"><i data-ico="telephone" data-size="20"></i>Appeler le 06 XX XX XX XX</a><a class="btn l"><i data-ico="devis" data-size="20"></i>Devis gratuit</a></div>
+ </div>
+ <div class="vis" id="vis">
+  <div class="im on"></div><div class="im"></div><div class="im"></div>
+  <div class="vtabs" id="vt">
+   <button class="on"><i data-ico="toit" data-size="26"></i><b>Couverture</b><small>Toiture, zinguerie, démoussage</small></button>
+   <button><i data-ico="truelle" data-size="26"></i><b>Maçonnerie</b><small>Extension, murs, façade</small></button>
+   <button><i data-ico="rouleau" data-size="26"></i><b>Peinture</b><small>Intérieur, extérieur, boiseries</small></button>
+  </div>
+ </div>
+</section>
+
+<div class="band"><div class="wrap"><div><b>15</b><span>ans de métier</span></div><div><b>500+</b><span>chantiers livrés</span></div><div><b>3</b><span>corps de métier</span></div><div><b>10</b><span>ans de garantie</span></div></div></div>
+
+<section><div class="wrap">
+ <div class="th"><div><span class="ref dk">Prestations</span><h2 style="margin-top:16px">Ce que nous réalisons</h2></div><p>Choisissez un métier : chaque prestation fait l'objet d'une page dédiée avec photos, méthode et fourchettes de prix.</p></div>
+ <div class="pt" id="pt"><button class="on" data-k="couverture"><i data-ico="toit" data-size="20"></i>Couverture</button><button data-k="maconnerie"><i data-ico="brique" data-size="20"></i>Maçonnerie</button><button data-k="peinture"><i data-ico="rouleau" data-size="20"></i>Peinture</button></div>
+ <div class="grid" id="grid"></div>
+ <div class="call"><div><h3>Besoin d'un avis sur vos travaux ?</h3><p>Un artisan vous répond directement, conseil gratuit.</p></div><a href="tel:+336XXXXXXXX"><i data-ico="telephone" data-size="30"></i>06 XX XX XX XX</a></div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+ <div class="th"><div><span class="ref">Méthode</span><h2 style="margin-top:16px">Un chantier maîtrisé de bout en bout</h2></div><p>Une organisation rigoureuse, un interlocuteur unique et des engagements écrits.</p></div>
+ <div class="steps">
+  <div><span class="n">01</span><br><i data-ico="telephone" data-size="30"></i><h4>Premier contact</h4><p>Vous nous exposez votre projet par téléphone.</p></div>
+  <div><span class="n">02</span><br><i data-ico="devis" data-size="30"></i><h4>Visite et devis</h4><p>Diagnostic sur place et chiffrage détaillé gratuit.</p></div>
+  <div><span class="n">03</span><br><i data-ico="calendrier" data-size="30"></i><h4>Exécution</h4><p>Planning tenu, chantier propre et sécurisé.</p></div>
+  <div><span class="n">04</span><br><i data-ico="bouclier" data-size="30"></i><h4>Réception</h4><p>Contrôle commun, garantie décennale.</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="th"><div><span class="ref dk">Réalisations</span><h2 style="margin-top:16px">Chantiers récents</h2></div><p style="justify-self:end"><a class="btn d">Voir toutes les réalisations<i data-ico="fleche" data-size="18"></i></a></p></div>
+ <div class="real" id="real"></div>
+ <div class="call"><div><h3>Un projet comparable ?</h3><p>Appelez-nous pour une visite et un devis gratuits.</p></div><a href="tel:+336XXXXXXXX"><i data-ico="telephone" data-size="30"></i>06 XX XX XX XX</a></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap avis">
+ <div class="note"><span class="ref dk">Avis clients</span><br><b>4,9</b><div class="st" id="st"></div><span>Note moyenne sur plus de 120 avis Google</span></div>
+ <div><blockquote>« Toiture, ravalement et peintures intérieures : tout a été coordonné par BL Bâtiment. Équipe sérieuse, délais tenus, chantier impeccable. »</blockquote><cite>Thomas B. — Rénovation complète</cite></div>
+</div></section>
+
+<footer><div class="wrap">
+ <div class="ft">
+  <div><a class="lk" style="margin-bottom:18px"><img src="assets/logo-dessin.png" alt=""><span><b><i>BL</i> BATIMENT</b></span></a><p>Couverture, maçonnerie et peinture. Artisans qualifiés, garantie décennale.</p></div>
+  <div><h5>Métiers</h5><a>Couverture</a><a>Maçonnerie</a><a>Peinture</a></div>
+  <div><h5>Entreprise</h5><a>À propos</a><a>Réalisations</a><a>Avis</a><a>Zones d'intervention</a></div>
+  <div><h5>Contact</h5><a href="tel:+336XXXXXXXX" style="color:#fff;font-family:Archivo;font-weight:700;font-size:26px">06 XX XX XX XX</a><a>contact@bl-batiment.fr</a></div>
+ </div>
+ <div class="copy"><span>© BL Bâtiment</span><span>Mentions légales · Confidentialité · Plan du site</span></div>
+</div></footer>
+<div class="mbar"><a href="tel:+336XXXXXXXX"><i data-ico="telephone" data-size="18"></i>Appeler</a><a><i data-ico="devis" data-size="18"></i>Mon devis</a></div>
+
+<script>
+const P=BL_PHOTOS,$=id=>document.getElementById(id);
+const ims=[...document.querySelectorAll('#vis .im')],keys=['couverture','maconnerie','peinture'],bt=[...document.querySelectorAll('#vt button')];
+ims.forEach((m,i)=>m.style.backgroundImage=`url(${blImg(P[keys[i]][[3,1,2][i]],2000)})`);
+let cur=0,tm;function hv(i){cur=i;ims.forEach((m,j)=>m.classList.toggle('on',j===i));bt.forEach((b,j)=>b.classList.toggle('on',j===i));clearTimeout(tm);tm=setTimeout(()=>hv((cur+1)%3),5500)}
+bt.forEach((b,i)=>b.onclick=()=>hv(i));hv(0);
+const S={couverture:[["Réfection de toiture","Ardoise, tuile, zinc"],["Zinguerie","Gouttières, chéneaux, noues"],["Démoussage","Nettoyage et hydrofuge"],["Réparation de fuite","Diagnostic et intervention rapide"]],
+maconnerie:[["Extension","Agrandissement de maison"],["Murs et clôtures","Parpaing, pierre, brique"],["Dalles et terrasses","Béton, chapes"],["Ravalement","Façades et enduits"]],
+peinture:[["Peinture intérieure","Murs, plafonds"],["Façades","Peinture extérieure"],["Boiseries","Volets, portes, menuiseries"],["Enduits","Finitions décoratives"]]};
+function grid(k){$('grid').innerHTML=S[k].map(([t,d],i)=>`<a class="it" style="animation-delay:${i*.06}s"><div class="im" style="background-image:url(${blImg(P[k][i],700)})"></div><div class="c"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${t}</h3><p>${d}</p></div></a>`).join('');
+ document.querySelectorAll('#pt button').forEach(b=>b.classList.toggle('on',b.dataset.k===k))}
+document.querySelectorAll('#pt button').forEach(b=>b.onclick=()=>grid(b.dataset.k));grid('couverture');
+const R=[["couverture",4,"Toiture en ardoise naturelle"],["maconnerie",2,"Extension en parpaing"],["peinture",3,"Intérieur lumineux"],["couverture",6,"Couverture en tuiles"],["maconnerie",5,"Reprise de façade"]];
+$('real').innerHTML=R.map(([k,i,t])=>`<a style="background-image:url(${blImg(P[k][i],1000)})"><span><small>${k==='maconnerie'?'Maçonnerie':k[0].toUpperCase()+k.slice(1)}</small><b>${t}</b></span></a>`).join('');
+$('st').innerHTML=blIco('etoile',24,true).repeat(5);
+</script>
+</body></html>
